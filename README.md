@@ -1,3 +1,2 @@
-# écris une ligne de présentation, enregistre
- # README
- 
+ Petite presentation 
+ Bonjour,je m'appelle raja.
